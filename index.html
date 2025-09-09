@@ -1,0 +1,271 @@
+
+
+
+
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Certificates - A.G. Surekha Madhuwanthi</title>
+  <style>
+    :root {
+      --accent: #2463a6;
+      --bg: #f6f7fb;
+      --card: #fff;
+      --text: #222;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+    }
+
+    /* Header */
+    .site-header {
+      background: var(--accent);
+      color: #fff;
+      padding: 20px 40px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+    }
+
+    .profile-pic {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #fff;
+      margin-right: 20px;
+    }
+
+    .header-info h1 {
+      margin: 0 0 5px 0;
+      font-size: 1.8rem;
+    }
+
+    .header-info p {
+      margin: 3px 0;
+      font-size: 0.95rem;
+      opacity: 0.9;
+    }
+
+    .header-info a {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+     /* Personal Summary */
+    .personal-summary {
+      max-width: 1000px;
+      margin: 30px auto;
+      padding: 20px;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+      line-height: 1.6;
+    }
+
+    /* Gallery */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 25px;
+      padding: 40px 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .certificate {
+      background: var(--card);
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+      position: relative;
+    }
+
+    .certificate:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+
+    .certificate img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+      display: block;
+      background: #fafafa;
+    }
+
+    .certificate p {
+      margin: 0;
+      padding: 15px 10px;
+      font-size: 0.95rem;
+      background: #f9f9f9;
+    }
+
+    /* Hover overlay for PDF download */
+   .certificate a {
+  display: block;
+  position: relative;
+  text-decoration: none;
+  color: inherit;
+}
+
+.certificate a::after {
+  content: "📄 View PDF";
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--accent);
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  opacity: 0;
+  transition: opacity 0.3s;
+  pointer-events: auto; /* <- allow click */
+}
+
+.certificate:hover a::after {
+  opacity: 1;
+}
+
+    /* Footer */
+    .site-footer {
+      padding: 25px 20px;
+      text-align: center;
+      color: #f6f3f3;
+      margin-top: 30px;
+      border-top: 1px solid #2463a6;
+      background: #2463a6;
+    }
+
+    .site-footer p {
+      margin: 5px 0;
+      font-size: 0.95rem;
+    }
+
+    .site-footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    @media (max-width: 768px){
+      .site-header {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+      .header-left {
+        margin-bottom: 15px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="header-left">
+      <img src="images/Myphoto.jpg" alt="A.G. Surekha Madhuwanthi" class="profile-pic">
+      <div class="header-info">
+        <h1>A.G. Surekha Madhuwanthi</h1>
+        <p>University Student </p>
+       <p>📞 +94 751550919| ✉️ surekagamage2001@gmail.com</p>
+    <p>💻 <a href="https://github.com/sureka01" target="_blank">GitHub Profile</a></p>
+       
+      </div>
+    </div>
+  </header>
+
+    <!-- Personal Summary -->
+  <section class="personal-summary">
+    <p>
+      A motivated and well-rounded individual with a positive personality, strong self-discipline, and excellent teamwork skills. 
+      I am seeking a suitable and challenging position in a progressive, organization-oriented company where I can contribute 
+      effectively and grow professionally. In addition to my core skills, I also possess hands-on experience in front-end development, 
+      enabling me to support both technical and collaborative tasks within a team environment.
+    </p>
+  </section>
+
+  <!-- Main gallery -->
+  <main>
+    <section class="gallery">
+
+      <div class="certificate">
+        <a href="PDF/Hnd.pdf" target="_blank">
+          <img src="images/hnd.png" alt="HND Certificate">
+        </a>
+        <p>HND in Computing — Esoft Metro College</p>
+      </div>
+
+      <div class="certificate">
+        <a href="PDF/Sitc.pdf" target="_blank">
+          <img src="images/sitc.png" alt="SITC IT Diploma">
+        </a>
+        <p>Diploma in Information Technology — SITC Campus</p>
+      </div>
+
+      <div class="certificate">
+        <a href="PDF/It.Imbs.pdf" target="_blank">
+          <img src="images/it imbs.png" alt="IMBS IT Diploma">
+        </a>
+        <p>Diploma in IT — IMBS Green Campus</p>
+      </div>
+
+      <div class="certificate">
+        <a href="PDF/Imbs hr.pdf" target="_blank">
+          <img src="images/hr.png" alt="HRM Diploma">
+        </a>
+        <p>Diploma in Human Resource Management — IMBS Green Campus</p>
+      </div>
+
+      <div class="certificate">
+        <a href="PDF/Aat.pdf" target="_blank">
+          <img src="images/aat.png" alt="AAT Certificate">
+        </a>
+        <p>AAT Course Level 1 & 2 — AAT Sri Lanka Institute</p>
+      </div>
+
+      <div class="certificate">
+        <a href="PDF/Ministry of tamil.pdf" target="_blank">
+          <img src="images/tamil.png" alt="Tamil Certificate">
+        </a>
+        <p>Certificate Course in Tamil — Ministry of Justice</p>
+      </div>
+
+      <div class="certificate">
+        <a href="PDF/al.pdf" target="_blank">
+          <img src="images/al.png" alt="G.C.E. Advanced Level">
+        </a>
+        <p>G.C.E. Advanced Level (Commerce Stream) — Mahamaya Balika Vidyalaya</p>
+      </div>
+
+    </section>
+  </main>
+
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <p><strong>A.G. Surekha Madhuwanthi</strong></p>
+    <p>📞 +94 751550919| ✉️ surekagamage2001@gmail.com</p>
+    <p>💻 <a href="https://github.com/sureka01" target="_blank">GitHub Profile</a></p>
+    <p>📍 kadawatha, Sri Lanka</p>
+    <small>© 2025 A.G. Surekha Madhuwanthi</small>
+  </footer>
+
+</body>
+</html>
